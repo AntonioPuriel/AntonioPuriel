@@ -2,7 +2,7 @@
 
 🌐 **Portfolio: [antoniopuriel.github.io](https://antoniopuriel.github.io)**
 
-Bioinformatician, PhD in Environmental Microbiology (Université de Pau et des Pays de l'Adour, 2025).
+**An engineer who chose science.** Trained in chemical and environmental engineering in Mexico, then a PhD in Environmental Microbiology (Université de Pau et des Pays de l'Adour, 2025). Bioinformatician.
 I build reproducible pipelines for high-throughput sequencing data and work closely with the people who generate it.
 
 **What I do**
@@ -19,6 +19,8 @@ I build reproducible pipelines for high-throughput sequencing data and work clos
 **Thesis**: [Microbial communities under oxic/anoxic oscillations in contaminated coastal sediments](https://hal.science/tel-05543123) (HAL)
 
 **Outside work**: [cienciaparacompartir](https://github.com/AntonioPuriel/cienciaparacompartir), science outreach in Spanish, English and French ([site](https://antoniopuriel.github.io/cienciaparacompartir/)): short stories with every claim linked to its study
+
+**Side project**: Catantum, a mobile memory game with kittens and trap cards, in development. TypeScript and React Native (Expo), with an online mode over WebSockets; seeded randomness, so the same seed and the same moves give the same game. AI-assisted: I design the rules, test and decide. The code is not public yet.
 
 **Currently** looking for research engineer and postdoctoral positions in bioinformatics (open to relocation), and freelance data analysis projects.
 English C1 · French B2 · Spanish native
